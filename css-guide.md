@@ -59,20 +59,19 @@
 
 ```
 ## 3. Naming Conventions
-For the CSS/SCSS naming conventions we use a modified [BEM](https://en.bem.info/method/naming-convention/#alternative-naming-schemes/ "BEM - block, element, modifier"). 
-This means we name CSS classes to give them a deeper meaning. 
+We use a modified [BEM](https://en.bem.info/method/naming-convention/#alternative-naming-schemes/ "BEM - block, element, modifier") for the CSS/SCSS naming conventions. This means we name CSS classes to give them a deeper meaning. 
 
 * Every selector is a class
-* Don't style #ids, element selectors and .js-xyz classes
-* Use hyphenes for the components and camelCase for the names
+* Do not style #ids, element selectors and .js-xyz classes
+* Use hyphens (-) for the components and camelCase for names
 
 ### JavaScript
 `.js-(className)`
 
-To seperate styling and functional behavoir, use the `.js-` prefix. 
-Add a `.js-(className)` class to an element that you want to select by JavaScript. 
+To separate styling and functional behaviour, use the `.js-` prefix. 
+Add a `.js-(className)` class to an element that you would like to select by JavaScript. 
 
-**Don't** style thouse classes.
+**Do not** style those classes.
 
 ```
 <a class="btn js-openMenu"</a>
