@@ -19,15 +19,16 @@
 ### BEM
 
 ## 2. General formatting
-* Two/four space indents (no tabs)
-* Put a space between the property and value `display: block;`
+* Four spaces for indentation (no tabs!!!)
+* Put a space between the property and value: `display: block;`
 * Put a semicolon at the end of every declaration
-* Put space between the last selector and the opening brace `.block { ...`
-* Use a new line for every selector and every declaration.
+* Put a space between the last selector and the opening brace: `.block { ...`
+* Use a newline for every selector and every declaration
 * Use shorthand when appropriate, but avoid the unnecessary use of it
-* When using vendor prefixed features, put the standard declaration last
-* Avoid specifying units for zero values `margin: 0 10px;`
-* Choose single quotation marks and none quotation marks in URI values 
+* When using vendor prefixed features, put the standard declaration at the end
+* Do not specif units for zero values: `margin: 0 10px;`
+* Use single quotes instead of double quotes
+* Do not use quotes in URI values: `url(/img/sprite.svg);`
 
 ```
 // Recommended example
