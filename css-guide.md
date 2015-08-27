@@ -20,16 +20,24 @@
 
 ## 2. General formatting
 
-### Four spaces for indentation (no tabs!!!)
-### Put a space between the property and value: `display: block;`
-### Put a semicolon at the end of every declaration
-### Put a space between the last selector and the opening brace: `.block { ...`
-### Use a newline for every selector and every declaration
-### Use shorthand when appropriate, but avoid the unnecessary use of it
-### When using vendor prefixed features, put the standard declaration at the end
-### Do not specif units for zero values: `margin: 0 10px;`
-### Use single quotes instead of double quotes
-### Do not use quotes in URI values: `url(/img/sprite.svg);`
+1. Four spaces for indentation (no tabs!!!)
+1. Put a space between the property and value
+  1. GOOD: `display: block;`
+  1. BAD : `display:block;`
+1. Put a semicolon at the end of every declaration
+1. Put a space between the last selector and the opening brace
+  1. GOOD: `.block { ...`
+  1. BAD: `.block{ ...`
+1. Use a newline for every selector and every declaration
+1. Use shorthand when appropriate, but avoid the unnecessary use of it
+1. When using vendor prefixed features, put the standard declaration at the end
+1. Do not specif units for zero values
+  1. GOOD: `margin: 0 10px;`
+  1. BAD: `margin: 0px 10px;`
+1. Use single quotes instead of double quotes
+1. Do not use quotes in URI values
+  1. GOOD: `url(/img/sprite.svg);`
+  1. BAD: `url('/img/sprite.svg');`
 
 ```
 // Recommended example
